@@ -1,0 +1,20 @@
+{
+  "name": "naira-words",
+  "version": "1.0.0",
+  "description": "Turn naira amounts into words for receipts, invoices and cheques. Zero dependencies.",
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "bin": {
+    "naira-words": "cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["naira", "nigeria", "amount-in-words", "number-to-words", "invoice", "receipt", "cheque"],
+  "author": "Fuhad Adeyanju",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
