@@ -27,6 +27,10 @@ test('numberToWords: thousands and up', () => {
 
 test('numberToWords: negatives and range', () => {
   assert.equal(numberToWords(-3), 'minus three');
+  assert.equal(
+    numberToWords(10n ** 15n - 1n),
+    'nine hundred and ninety-nine trillion nine hundred and ninety-nine billion nine hundred and ninety-nine million nine hundred and ninety-nine thousand nine hundred and ninety-nine',
+  );
   assert.throws(() => numberToWords(10n ** 15n), RangeError);
 });
 
